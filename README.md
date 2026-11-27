@@ -21,7 +21,7 @@ The high-level business process consists of the following activities:
 Executive Management reviews real-time dashboards and business intelligence reports to support strategic decision-making and continuous business improvement
 
 
-**Documents attached:BRD, Gap Analysis, Index, FRD, FRS, Acceptance Criteria, BPMN diagrams, UAT, RTM, Root Cause Analysis, Decision Support, and User Stories**
+**Documents attached: Product Backlog - User Stories & Acceptance Criteria**
 
 
 Proposed CG Website: https://www.figma.com/design/zSbQcZdneAPUZrXWIVSS92/CG?node-id=0-1&p=f&t=x3mMUYn1fC7mmSTy-0
